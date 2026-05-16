@@ -1,0 +1,9 @@
+class AddDiscardedAtToProjectsAndTasks < ActiveRecord::Migration[8.1]
+  def change
+    add_column :projects, :discarded_at, :datetime
+    add_index :projects, :discarded_at
+
+    add_column :tasks, :discarded_at, :datetime
+    add_index :tasks, :discarded_at
+  end
+end
