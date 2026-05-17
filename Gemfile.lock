@@ -328,6 +328,8 @@ GEM
       ffi (~> 1.12)
       logger
     securerandom (0.4.1)
+    shoulda-matchers (7.0.1)
+      activesupport (>= 7.1)
     solid_cable (3.0.12)
       actioncable (>= 7.2)
       activejob (>= 7.2)
@@ -396,6 +398,7 @@ DEPENDENCIES
   rswag-specs (~> 2.17)
   rswag-ui (~> 2.17)
   rubocop-rails-omakase
+  shoulda-matchers (~> 7.0)
   solid_cable
   solid_cache
   solid_queue

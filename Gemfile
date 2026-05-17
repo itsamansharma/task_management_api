@@ -61,3 +61,5 @@ gem "rspec-rails", "~> 8.0", :groups => [:development, :test]
 gem "rswag-specs", "~> 2.17", :groups => [:development, :test]
 
 gem "discard", "~> 1.4"
+
+gem "shoulda-matchers", "~> 7.0", :group => :test
